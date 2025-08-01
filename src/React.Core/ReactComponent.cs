@@ -13,6 +13,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using JavaScriptEngineSwitcher.Core;
 using Newtonsoft.Json;
+using React.Core;
 using React.Exceptions;
 
 namespace React
@@ -251,12 +252,27 @@ namespace React
 				writer.Write("window.addEventListener('DOMContentLoaded', function() {");
 			}
 
-			writer.Write(
-				!_configuration.UseServerSideRendering || ClientOnly ? "ReactDOM.render(" : "ReactDOM.hydrate(");
-			WriteComponentInitialiser(writer);
-			writer.Write(", document.getElementById(\"");
-			writer.Write(ContainerId);
-			writer.Write("\"))");
+			if (_configuration.ReactVersion == ReactVersions.React19)
+			{
+				// React 19 uses the new ReactDOMClient API: ReactDOMClient.hydrateRoot(container, element)
+				writer.Write(
+					!_configuration.UseServerSideRendering || ClientOnly ? "ReactDOM.render(" : "ReactDOMClient.hydrateRoot(");
+				writer.Write("document.getElementById(\"");
+				writer.Write(ContainerId);
+				writer.Write("\"), ");
+				WriteComponentInitialiser(writer);
+				writer.Write(")");
+			}
+			else
+			{
+				// React 18- uses the old ReactDOM API: ReactDOM.hydrate(element, container)
+				writer.Write(
+					!_configuration.UseServerSideRendering || ClientOnly ? "ReactDOM.render(" : "ReactDOM.hydrate(");
+				WriteComponentInitialiser(writer);
+				writer.Write(", document.getElementById(\"");
+				writer.Write(ContainerId);
+				writer.Write("\"))");
+			}
 
 			if (waitForDOMContentLoad)
 			{

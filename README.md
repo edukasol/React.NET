@@ -1,4 +1,10 @@
-# [ReactJS.NET](http://reactjs.net/)
+# Fork of [ReactJS.NET](http://reactjs.net/) with basic support for React 19
+
+* New configuration to choose between React 18 and lower or React 19: `.SetReactVersion(ReactVersions.React19)`
+* Update `Html.ReactInitJavaScript()` logic:
+  * React 18: `ReactDOM.hydrate(element, container)` kept as-is.
+  * React 19: `ReactDOMClient.hydrateRoot(container, element)`
+---
 
 ReactJS.NET is a library that makes it easier to use [Babel](http://babeljs.io/) along with Facebook's [React](https://reactjs.org/) and [JSX](https://reactjs.org/docs/jsx-in-depth.html) from C#.
 

@@ -1,6 +1,7 @@
-﻿Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 15
-VisualStudioVersion = 15.0.27004.2002
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35617.110 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{F567B25C-E869-4C93-9C96-077761250F87}"
 EndProject
@@ -69,6 +70,8 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "React.Tests.Common", "..\tests\React.Tests.Common\React.Tests.Common.csproj", "{29F7122F-ECBB-4EBE-A2BB-3A00CED73C19}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "React.Template", "React.Template\React.Template.csproj", "{FE067035-C82A-49D4-BFBE-4B0AF82F0817}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "React.Sample.RazorPage", "React.Sample.RazorPage\React.Sample.RazorPage.csproj", "{2EC54D15-A570-4DD2-A64C-63CF1AC06901}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -156,6 +159,10 @@ Global
 		{FE067035-C82A-49D4-BFBE-4B0AF82F0817}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FE067035-C82A-49D4-BFBE-4B0AF82F0817}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{FE067035-C82A-49D4-BFBE-4B0AF82F0817}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EC54D15-A570-4DD2-A64C-63CF1AC06901}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EC54D15-A570-4DD2-A64C-63CF1AC06901}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EC54D15-A570-4DD2-A64C-63CF1AC06901}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EC54D15-A570-4DD2-A64C-63CF1AC06901}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -180,6 +187,7 @@ Global
 		{083462CB-2FC0-4508-A7ED-4B77B44C3E23} = {F567B25C-E869-4C93-9C96-077761250F87}
 		{5EBC5EA6-7234-40E0-A07B-75D01385FAD2} = {F567B25C-E869-4C93-9C96-077761250F87}
 		{29F7122F-ECBB-4EBE-A2BB-3A00CED73C19} = {F567B25C-E869-4C93-9C96-077761250F87}
+		{2EC54D15-A570-4DD2-A64C-63CF1AC06901} = {A51CE5B6-294F-4D39-B32B-BF08DAF9B40B}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {DCF4A41E-C60D-4086-98A9-6F8508D7E8D0}

@@ -9,6 +9,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json;
+using React.Core;
 using React.Exceptions;
 
 namespace React
@@ -51,6 +52,7 @@ namespace React
 					ex.Message,
 					ContainerId
 				), ex);
+			ReactVersion = ReactVersions.React18;
 		}
 
 		/// <summary>
@@ -373,6 +375,21 @@ namespace React
 		public IReactSiteConfiguration SetReactAppBuildPath(string reactAppBuildPath)
 		{
 			ReactAppBuildPath = reactAppBuildPath;
+			return this;
+		}
+
+		/// <summary>
+		/// Gets or sets the React version to use. Supports "18 or 19".
+		/// </summary>
+		public string ReactVersion { get; set; }
+
+		/// <summary>
+		/// Sets the React version to use.
+		/// </summary>
+		/// <returns>The configuration, for chaining</returns>
+		public IReactSiteConfiguration SetReactVersion(string value)
+		{
+			ReactVersion = value;
 			return this;
 		}
 	}

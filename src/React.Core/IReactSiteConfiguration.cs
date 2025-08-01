@@ -228,5 +228,16 @@ namespace React
 		/// <param name="reactAppBuildPath"></param>
 		/// <returns></returns>
 		IReactSiteConfiguration SetReactAppBuildPath(string reactAppBuildPath);
+
+		/// <summary>
+		/// Gets or sets the React version to use. Supports "18 or 19".
+		/// </summary>
+		string ReactVersion { get; set; }
+
+		/// <summary>
+		/// Sets the React configuration to use.
+		/// </summary>
+		/// <returns>The configuration, for chaining</returns>
+		IReactSiteConfiguration SetReactVersion(string value);
 	}
 }
