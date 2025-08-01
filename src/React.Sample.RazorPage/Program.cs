@@ -4,6 +4,7 @@ using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
 using Newtonsoft.Json.Serialization;
 using React.AspNet;
+using React.Core;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -36,6 +37,7 @@ app.UseReact(config =>
 	config
 		.SetLoadBabel(false)
 		.SetLoadReact(false)
+		.SetReactVersion(ReactVersions.React19)
 		.AddScriptWithoutTransform("~/dist/server.js")
 		.SetReuseJavaScriptEngines(true)
 		.SetJsonSerializerSettings(new JsonSerializerSettings
