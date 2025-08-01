@@ -31,7 +31,7 @@
     <EmbeddedResource Remove="Resources\babel-legacy\node_modules\**" />
     <None Remove="node_modules\**" />
     <None Remove="Resources\babel-legacy\node_modules\**" />
-    <None Include="..\..\site\jekyll\img\logo_64.png" Pack="true" PackagePath="\"/>
+    <None Include="..\..\site\jekyll\img\logo_64.png" Pack="true" PackagePath="\" />
   </ItemGroup>
 
   <ItemGroup>
@@ -40,9 +40,7 @@
 
   <ItemGroup>
     <Compile Include="..\SharedAssemblyInfo.cs" />
-    <Compile Include="..\SharedAssemblyVersionInfo.cs" />
-    <EmbeddedResource Include="Resources\babel-legacy.generated.min.js" />
-    <EmbeddedResource Include="Resources\shims.js;Resources\react.generated.js;Resources\react.generated.min.js;Resources\babel.generated.min.js" />
+    <EmbeddedResource Include="Resources\shims.js" />
   </ItemGroup>
 
   <ItemGroup>

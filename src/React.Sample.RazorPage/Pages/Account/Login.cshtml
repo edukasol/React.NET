@@ -1,0 +1,16 @@
+@page
+@model React.Sample.RazorPage.Pages.Account.Login
+@{
+    ViewData["Title"] = "Login";
+
+    var LoginFormProps = new
+    {
+        forgotPasswordUrl = Model.ForgotPasswordUrl,
+        enableLocalLogin = Model.EnableLocalLogin,
+        input = Model.Input,
+        antiForgeryToken = Model.AntiForgeryToken,
+    };
+}
+
+
+@Html.React("Pages.Login", LoginFormProps)
